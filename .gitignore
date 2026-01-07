@@ -1,0 +1,19 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Azure ML
+config.json
+azureml_*.json
+
+# Data / sensitive
+*.pdf
+/tmp/
+mnt/
+
+data/*.csv
+data/*.pdf
+
+
+# OS
+.DS_Store
