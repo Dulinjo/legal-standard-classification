@@ -28,8 +28,3 @@ Each document was represented as:
   - manually selected gold passages
   - full reasoning texts
   - fixed-length sliding windows with document-level aggregation
-
-## Key Finding
-Segmenting judicial reasoning into fixed-length windows significantly improves
-classification performance compared to treating the full text as a single block.
-
